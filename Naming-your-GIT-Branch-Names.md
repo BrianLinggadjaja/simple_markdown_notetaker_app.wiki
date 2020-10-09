@@ -13,7 +13,7 @@ For any branches ready to be staged must follow the following convention.
 * `TaskHeader`: Brief task header for what the task represents.
 
 ### Example
-`Design-001_RemoveAllProvisions`
+`Interface-001_RemoveAllProvisions`
 
 Take note of how the `Task#` is followed by leading zeros if the number is not large enough.
 Also notice how the `TaskHeader` is in **PascalCase**.
