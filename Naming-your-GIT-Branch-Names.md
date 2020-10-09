@@ -25,4 +25,6 @@ Also notice how the `TaskHeader` is in **PascalCase**.
 ## Handling Special Cases
 If there are any special cases where we need a special branch we will use a special format as follows.
 
-`SPECIAL:ShortTaskDescription`
+`SPECIAL:BriefTaskHeader`
+
+Having `SPECIAL` in front of the task header will help denote it's special case indicator.
