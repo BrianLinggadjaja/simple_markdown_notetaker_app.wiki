@@ -1,7 +1,11 @@
-# GIT Branch Naming Convention
+# Branch Naming Convention
 For any branches ready to be staged must follow the following convention.
 
 `ROLE-Task#_TaskHeader`
+
+
+***
+
 
 ## Breakdown
 * `ROLE`: Represents what task group this branch is apart of.
