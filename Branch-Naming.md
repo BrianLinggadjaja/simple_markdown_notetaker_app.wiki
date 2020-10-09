@@ -1,4 +1,4 @@
-# GIT Branch Naming
+# GIT Branch Naming Convention
 For any branches ready to be staged must follow the following convention.
 
 `ROLE-Task#_TaskHeader`
