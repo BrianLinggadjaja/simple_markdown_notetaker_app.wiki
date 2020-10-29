@@ -16,4 +16,4 @@ Project “Markdown Notetaker” is a Single Page Application (SPA) that allows 
 
 ### Test
 1. 
-2. Use the [ProjectRepository](https://github.com/BrianLinggadjaja/markdown_notetaker) commands to spin-up or build your enviornment
+2. Use the [ProjectRepository](https://github.com/BrianLinggadjaja/markdown_notetaker) commands to spin-up or build your environment
