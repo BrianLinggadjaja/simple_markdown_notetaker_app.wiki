@@ -21,6 +21,8 @@ Project “Markdown Notetaker” is a Single Page Application (SPA) that allows 
 
 ## Extras
 ### Learning to Navigating/Manage your Environment (Videos)
+[Setting up an advanced development environment for __**Windows 10**__](https://www.youtube.com/watch?v=-atblwgc63E)
+
 [Navigating a Linux Terminal](https://www.youtube.com/watch?v=MnY0K-3_Fjk)
 
 [Learning GIT & GitHub](https://www.youtube.com/watch?v=MnY0K-3_Fjk)
@@ -33,5 +35,8 @@ Project “Markdown Notetaker” is a Single Page Application (SPA) that allows 
 
 ### Learning Web Accessibility
 [Accessibility Overview](https://www.youtube.com/watch?v=-ao_Kc_8rpE) (Video)
+
 [Accessibility Checklist](https://www.a11yproject.com/checklist/) (Article)
 
+### General Overviews/Explanations of Technologies
+I follow a channel called [**FireShip.io**](https://www.youtube.com/c/AngularFirebase/videos) on YouTube and has some amazing videos explaining a lot of popular technologies.
