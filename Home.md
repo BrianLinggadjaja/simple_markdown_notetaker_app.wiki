@@ -21,7 +21,7 @@ Project “Markdown Notetaker” is a Single Page Application (SPA) that allows 
 
 ## Extras
 ### Learning to Navigating/Manage your Environment (Videos)
-[Setting up an advanced development environment for __**Windows 10**__](https://www.youtube.com/watch?v=-atblwgc63E)
+[Setting up an advanced development environment for **Windows 10**](https://www.youtube.com/watch?v=-atblwgc63E)
 
 [Navigating a Linux Terminal](https://www.youtube.com/watch?v=MnY0K-3_Fjk)
 
